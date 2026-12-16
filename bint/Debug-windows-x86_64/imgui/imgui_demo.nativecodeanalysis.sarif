@@ -1,0 +1,51 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.44.35228.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui_demo.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "84fd432b6c50743f91a7775f65bafbdc0ad0fc0114f920525bb1695c3d05709a"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui.h"
+          },
+          "hashes": {
+            "sha-256": "c5896b1a67339790565887e0ea2ff4b6bdde80f37864c711507bf83b6c1f4af4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imconfig.h"
+          },
+          "hashes": {
+            "sha-256": "d9eebb853e534e39692f96c7521146f77017c9096c6945a5635a0737abefe48e"
+          }
+        }
+      ]
+    }
+  ]
+}

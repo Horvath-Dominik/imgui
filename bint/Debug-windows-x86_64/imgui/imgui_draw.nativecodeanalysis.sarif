@@ -1,0 +1,108 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [
+        {
+          "ruleId": "C26819",
+          "message": {
+            "text": "Unannotated fallthrough between switch labels (es.78)."
+          },
+          "analysisTarget": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui_draw.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imstb_truetype.h"
+                },
+                "region": {
+                  "startLine": 2205,
+                  "startColumn": 12
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "stbtt__run_charstring",
+                  "decoratedName": "?stbtt__run_charstring@@YAHPEBUstbtt_fontinfo@@HPEAUstbtt__csctx@@@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.44.35228.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui_draw.cpp"
+          },
+          "roles": [
+            "analysisTarget"
+          ],
+          "hashes": {
+            "sha-256": "29402eca832c54b254a37b99c262bb1243e02cabc9e7d4595d427ed829685f5d"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imstb_truetype.h"
+          },
+          "roles": [
+            "resultFile"
+          ],
+          "hashes": {
+            "sha-256": "d3b17c9e59cd53038369a8423d841a73aefe22a38da8e55a796dfac95f1e4777"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui.h"
+          },
+          "hashes": {
+            "sha-256": "c5896b1a67339790565887e0ea2ff4b6bdde80f37864c711507bf83b6c1f4af4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imconfig.h"
+          },
+          "hashes": {
+            "sha-256": "d9eebb853e534e39692f96c7521146f77017c9096c6945a5635a0737abefe48e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui_internal.h"
+          },
+          "hashes": {
+            "sha-256": "e38962626e0c3fc86df1e391948d0f903c8e1054d031578407d7f1cb57e09087"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imstb_rectpack.h"
+          },
+          "hashes": {
+            "sha-256": "1eaf8b8b12d7bf880262640f4b1ddb6c62027630139462d7759fd6fd219c6d95"
+          }
+        }
+      ]
+    }
+  ]
+}

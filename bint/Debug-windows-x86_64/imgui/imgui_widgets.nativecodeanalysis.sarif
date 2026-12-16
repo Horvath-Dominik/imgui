@@ -1,0 +1,2236 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://schemastore.azurewebsites.net/schemas/json/sarif-2.1.0-rtm.5.json",
+  "runs": [
+    {
+      "results": [
+        {
+          "ruleId": "C6011",
+          "message": {
+            "text": "Dereferencing NULL pointer 'state'. "
+          },
+          "analysisTarget": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui_widgets.cpp"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                },
+                "region": {
+                  "startLine": 5614,
+                  "startColumn": 13,
+                  "endLine": 5614,
+                  "endColumn": 50
+                }
+              },
+              "logicalLocations": [
+                {
+                  "fullyQualifiedName": "ImGui::InputTextEx",
+                  "decoratedName": "?InputTextEx@ImGui@@YA_NPEBD0PEADHAEBUImVec2@@HP6AHPEAUImGuiInputTextCallbackData@@@ZPEAX@Z",
+                  "kind": "function"
+                }
+              ]
+            }
+          ],
+          "codeFlows": [
+            {
+              "threadFlows": [
+                {
+                  "locations": [
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4799,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4800,
+                            "startColumn": 15
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4803,
+                            "startColumn": 5
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4804,
+                            "startColumn": 5
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4805,
+                            "startColumn": 5
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4806,
+                            "startColumn": 5
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4807,
+                            "startColumn": 5
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4808,
+                            "startColumn": 5
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4810,
+                            "startColumn": 19
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4811,
+                            "startColumn": 14
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4812,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4814,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4815,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4817,
+                            "startColumn": 9
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4818,
+                            "startColumn": 19
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4819,
+                            "startColumn": 19
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4820,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4821,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4822,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4823,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4825,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4826,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4828,
+                            "startColumn": 18
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4829,
+                            "startColumn": 12
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4830,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4831,
+                            "startColumn": 9
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4833,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4834,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4835,
+                            "startColumn": 14
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4836,
+                            "startColumn": 73
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4841,
+                            "startColumn": 26
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4842,
+                            "startColumn": 30
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4845,
+                            "startColumn": 151
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4849,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4850,
+                            "startColumn": 24
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4854,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4855,
+                            "startColumn": 21
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4856,
+                            "startColumn": 21
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4857,
+                            "startColumn": 21
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4858,
+                            "startColumn": 14
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4859,
+                            "startColumn": 25
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4860,
+                            "startColumn": 20
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4861,
+                            "startColumn": 22
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4862,
+                            "startColumn": 28
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4868,
+                            "startColumn": 21
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4869,
+                            "startColumn": 49
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4870,
+                            "startColumn": 35
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4871,
+                            "startColumn": 22
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4874,
+                            "startColumn": 27
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4875,
+                            "startColumn": 34
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4876,
+                            "startColumn": 36
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4888,
+                            "startColumn": 10
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4889,
+                            "startColumn": 9
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4891,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4895,
+                            "startColumn": 26
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4897,
+                            "startColumn": 34
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4899,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4900,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4901,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4902,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4903,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4904,
+                            "startColumn": 9
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4909,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4910,
+                            "startColumn": 11
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4911,
+                            "startColumn": 9
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4912,
+                            "startColumn": 20
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4914,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4915,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4916,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4917,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4918,
+                            "startColumn": 19
+                          }
+                        },
+                        "message": {
+                          "text": "'state' may be NULL"
+                        }
+                      },
+                      "kinds": [
+                        "declaration"
+                      ],
+                      "importance": "essential"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4919,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4920,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4921,
+                            "startColumn": 10
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4922,
+                            "startColumn": 10
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4924,
+                            "startColumn": 11
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4926,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4927,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4928,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4929,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4930,
+                            "startColumn": 9
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'init_reload_from_user_buf' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 4942,
+                            "startColumn": 85
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '<branch condition>' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5002,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5003,
+                            "startColumn": 26
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '<branch condition>' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5012,
+                            "startColumn": 20
+                          }
+                        },
+                        "message": {
+                          "text": "Enter this branch, (assume 'g.ActiveId==id')"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5016,
+                            "startColumn": 24
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5017,
+                            "startColumn": 29
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5017,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5018,
+                            "startColumn": 24
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5017,
+                            "startColumn": 29
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5017,
+                            "startColumn": 23
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5018,
+                            "startColumn": 24
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5017,
+                            "startColumn": 29
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5019,
+                            "startColumn": 13
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'user_clicked' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5021,
+                            "startColumn": 35
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5022,
+                            "startColumn": 26
+                          }
+                        },
+                        "message": {
+                          "text": "Enter this branch, (assume '<branch condition>')"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5024,
+                            "startColumn": 39
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5025,
+                            "startColumn": 24
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5026,
+                            "startColumn": 24
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5028,
+                            "startColumn": 13
+                          }
+                        },
+                        "message": {
+                          "text": "Enter this branch, (assume 'is_multiline')"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5030,
+                            "startColumn": 24
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5031,
+                            "startColumn": 24
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5034,
+                            "startColumn": 13
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'is_osx' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5038,
+                            "startColumn": 26
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'is_multiline&&state!=0' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5042,
+                            "startColumn": 25
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'is_readonly&&state!=0' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5044,
+                            "startColumn": 19
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'state!=0' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5049,
+                            "startColumn": 15
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'state!=0' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5053,
+                            "startColumn": 26
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'g.ActiveId==id&&state==0' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5057,
+                            "startColumn": 48
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '<branch condition>' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5061,
+                            "startColumn": 10
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5062,
+                            "startColumn": 10
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5063,
+                            "startColumn": 10
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5064,
+                            "startColumn": 10
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5067,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5068,
+                            "startColumn": 10
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5071,
+                            "startColumn": 21
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '<branch condition>' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5074,
+                            "startColumn": 23
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'state!=0&&state->ID==id' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5090,
+                            "startColumn": 20
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'g.ActiveId==id' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5206,
+                            "startColumn": 10
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5207,
+                            "startColumn": 56
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '<branch condition>' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5377,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5378,
+                            "startColumn": 9
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5379,
+                            "startColumn": 20
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'g.ActiveId==id' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5514,
+                            "startColumn": 40
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '<branch condition>' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5534,
+                            "startColumn": 24
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'apply_new_text!=0' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5563,
+                            "startColumn": 26
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '<branch condition>' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5570,
+                            "startColumn": 9
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '!is_multiline' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5576,
+                            "startColumn": 12
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5577,
+                            "startColumn": 12
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5578,
+                            "startColumn": 9
+                          }
+                        },
+                        "message": {
+                          "text": "Enter this branch, (assume 'is_multiline')"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5579,
+                            "startColumn": 27
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5584,
+                            "startColumn": 15
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5585,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5586,
+                            "startColumn": 17
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5590,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5591,
+                            "startColumn": 32
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '<branch condition>' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5599,
+                            "startColumn": 16
+                          }
+                        }
+                      },
+                      "importance": "unimportant"
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5600,
+                            "startColumn": 29
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume '<branch condition>' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5606,
+                            "startColumn": 14
+                          }
+                        },
+                        "message": {
+                          "text": "Skip this branch, (assume 'is_displaying_hint' is false)"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5613,
+                            "startColumn": 47
+                          }
+                        },
+                        "message": {
+                          "text": "Enter this branch, (assume '<branch condition>')"
+                        }
+                      },
+                      "kinds": [
+                        "branch"
+                      ]
+                    },
+                    {
+                      "location": {
+                        "physicalLocation": {
+                          "artifactLocation": {
+                            "uri": "file:///E:/dev/uni/projektmunka/Projektmunka/Engine/deps/imgui/imgui_widgets.cpp"
+                          },
+                          "region": {
+                            "startLine": 5614,
+                            "startColumn": 29
+                          }
+                        },
+                        "message": {
+                          "text": "'state' is dereferenced, but may still be NULL"
+                        }
+                      },
+                      "kinds": [
+                        "usage"
+                      ],
+                      "importance": "essential"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "tool": {
+        "driver": {
+          "name": "PREfast",
+          "fullName": "MSVC Code Analysis",
+          "version": "14.44.35228.0",
+          "informationUri": "https://aka.ms/cpp/ca"
+        }
+      },
+      "invocations": [
+        {
+          "executionSuccessful": true
+        }
+      ],
+      "artifacts": [
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui_widgets.cpp"
+          },
+          "roles": [
+            "analysisTarget",
+            "resultFile"
+          ],
+          "hashes": {
+            "sha-256": "41755bc8188e79b29c91faba9977d1929f9189b1984eba9f13e21bd23fc4ec68"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui.h"
+          },
+          "hashes": {
+            "sha-256": "c5896b1a67339790565887e0ea2ff4b6bdde80f37864c711507bf83b6c1f4af4"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imconfig.h"
+          },
+          "hashes": {
+            "sha-256": "d9eebb853e534e39692f96c7521146f77017c9096c6945a5635a0737abefe48e"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imgui_internal.h"
+          },
+          "hashes": {
+            "sha-256": "e38962626e0c3fc86df1e391948d0f903c8e1054d031578407d7f1cb57e09087"
+          }
+        },
+        {
+          "location": {
+            "uri": "file:///e:/dev/uni/projektmunka/projektmunka/engine/deps/imgui/imstb_textedit.h"
+          },
+          "hashes": {
+            "sha-256": "52aeef63f764a096a0d705d3478dad948cd150a0b7e669d5e1d558ad581cb1bc"
+          }
+        }
+      ]
+    }
+  ]
+}

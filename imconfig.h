@@ -27,6 +27,11 @@
 //#define IMGUI_API __declspec(dllexport)                   // MSVC Windows: DLL export
 //#define IMGUI_API __declspec(dllimport)                   // MSVC Windows: DLL import
 //#define IMGUI_API __attribute__((visibility("default")))  // GCC/Clang: override visibility when set is hidden
+#ifdef ENGINE_PLATFORM_WINDOWS
+    #define IMGUI_API __declspec(dllexport)
+#elif ENGINE_PLATFORM_LINUX
+    #define IMGUI_API __attribute__((visibility("default")))
+#endif
 
 //---- Don't define obsolete functions/enums/behaviors. Consider enabling from time to time after updating to clean your code of obsolete functions/names.
 //#define IMGUI_DISABLE_OBSOLETE_FUNCTIONS
